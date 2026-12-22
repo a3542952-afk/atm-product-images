@@ -1,0 +1,18 @@
+Recreate EXACTLY the product in the attached photo — same shape, same cut pattern, same number of pieces and elements, same layout, same proportions. Do NOT redesign, simplify or add anything. Only change the background / scene as I specify.
+
+PRODUCT: A set of 4 separate teardrop-shaped black matte MDF wood wall art pieces (laser cut, 6 mm thick), each 20 x 30 cm, arranged in two rows of two. Piece 1: two coffee beans cut out inside a solid teardrop. Piece 2: a teardrop outline frame with a wide coffee bowl-cup and a steam curl inside. Piece 3: solid teardrop with a cut-out cup and steam. Piece 4: solid teardrop with a cut-out cup on a saucer with a small handle and steam. Exactly like the photo.
+
+Create a complete e-commerce image set of 10 square images (2048x2048) and give them to me as ONE downloadable ZIP file named COFDROP4_Image_Set.zip containing exactly these files:
+1. COFDROP4_MAIN.png — the product alone, front view, on a pure white background (RGB 255,255,255), filling about 85% of the frame. No text added, no logo, no watermark, no props, no packaging.
+2. COFDROP4_LIFE_1.png — the 4 pieces in a 2x2 arrangement on a beige tiled kitchen wall above a coffee maker on the counter, morning light.
+3. COFDROP4_LIFE_2.png — the 4 pieces in a 2x2 arrangement above a home coffee bar shelf with mugs, a grinder and jars of beans, warm lamp light.
+4. COFDROP4_LIFE_3.png — the 4 pieces in a 2x2 arrangement on a light wall in a modern kitchen above a breakfast table, natural daylight.
+5. COFDROP4_LIFE_4.png — the 4 pieces in a 2x2 arrangement on the wall of a cosy reading-and-coffee corner with an armchair and a side table with a cup of coffee, warm evening light.
+   (In all lifestyle images: photorealistic, real home atmosphere, the product shown at its TRUE real-world size relative to furniture — not oversized — and still exactly the same design, piece count and black matte colour.)
+6. COFDROP4_ZOOM.png — close-up macro of the laser-cut edges and the black matte finish of the MDF wood.
+7. COFDROP4_SCALE.png — the product held by or next to an adult hand / a standard coffee mug so the real size is clear.
+8. COFDROP4_DIM_EN.png — the product on white with clean measurement arrows and labels in English: each piece 20 cm wide x 30 cm high, thickness 6 mm, 4 pieces. Use exactly these numbers, nothing else.
+9. COFDROP4_DIM_AR.png — the same measurement image with Arabic labels: كل قطعة 20 سم عرض × 30 سم طول، السمك 6 مم، 4 قطع. Use exactly these numbers and correctly spelled Arabic.
+10. COFDROP4_PACKAGE.png — package contents laid flat on white: exactly 4 black teardrop pieces. Nothing else (no screws, no tools, no extra pieces).
+
+Rules: same black matte colour and identical design in every image; do not add any brand name, logo or watermark anywhere; no extra accessories that are not in the box. Deliver the ZIP file.

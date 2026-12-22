@@ -1,0 +1,18 @@
+Recreate EXACTLY the product in the attached photo — same shape, same cut pattern, same number of pieces and elements, same layout, same proportions. Do NOT redesign, simplify or add anything. Only change the background / scene as I specify.
+
+PRODUCT: A set of 3 separate square black matte MDF wood wall art frames (laser cut, 6 mm thick), each 30 x 30 cm, hung side by side. Frame 1: two coffee beans. Frame 2: a teapot with a lid and a curved handle on the left. Frame 3: a wide coffee cup with a small handle on the left and one wavy steam curl above it. Each silhouette is connected to its own thin square outer frame exactly like the photo.
+
+Create a complete e-commerce image set of 10 square images (2048x2048) and give them to me as ONE downloadable ZIP file named COFBEANPOT3_Image_Set.zip containing exactly these files:
+1. COFBEANPOT3_MAIN.png — the product alone, front view, on a pure white background (RGB 255,255,255), filling about 85% of the frame. No text added, no logo, no watermark, no props, no packaging.
+2. COFBEANPOT3_LIFE_1.png — the 3 frames on a warm beige kitchen wall above a wooden coffee corner shelf with a coffee machine, glass jars of coffee beans and mugs, morning sunlight.
+3. COFBEANPOT3_LIFE_2.png — the 3 frames above a small home coffee bar / buffet in a cosy living room, with a French press, cups and a plant, evening warm lamp light.
+4. COFBEANPOT3_LIFE_3.png — the 3 frames on a light wall in a modern kitchen above a countertop with a kettle and a breakfast tray, natural daylight.
+5. COFBEANPOT3_LIFE_4.png — the 3 frames on the wall of a small cozy café-style dining nook with a round wooden table and two cups of coffee, warm ambient light.
+   (In all lifestyle images: photorealistic, real home atmosphere, the product shown at its TRUE real-world size relative to furniture — not oversized — and still exactly the same design, piece count and black matte colour.)
+6. COFBEANPOT3_ZOOM.png — close-up macro of the laser-cut edges and the black matte finish of the MDF wood.
+7. COFBEANPOT3_SCALE.png — the product held by or next to an adult hand / a standard coffee mug so the real size is clear.
+8. COFBEANPOT3_DIM_EN.png — the product on white with clean measurement arrows and labels in English: each frame 30 cm wide x 30 cm high, thickness 6 mm, 3 pieces. Use exactly these numbers, nothing else.
+9. COFBEANPOT3_DIM_AR.png — the same measurement image with Arabic labels: كل برواز 30 سم عرض × 30 سم طول، السمك 6 مم، 3 قطع. Use exactly these numbers and correctly spelled Arabic.
+10. COFBEANPOT3_PACKAGE.png — package contents laid flat on white: exactly 3 black square frames (coffee beans, teapot, coffee cup). Nothing else (no screws, no tools, no extra pieces).
+
+Rules: same black matte colour and identical design in every image; do not add any brand name, logo or watermark anywhere; no extra accessories that are not in the box. Deliver the ZIP file.

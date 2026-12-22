@@ -1,0 +1,18 @@
+Recreate EXACTLY the product in the attached photo — same shape, same cut pattern, same number of pieces and elements, same layout, same proportions. Do NOT redesign, simplify or add anything. Only change the background / scene as I specify.
+
+PRODUCT: A black matte MDF wood laser-cut wall decoration made of 3 separate pieces hung in a row: the script word 'Coffee' on the left, in the middle an hourglass whose top half is a coffee cup with a handle and a small steam curl, and the script word 'Home' on the right. The words must be spelled exactly 'Coffee' and 'Home' in the same script style as the photo.
+
+Create a complete e-commerce image set of 10 square images (2048x2048) and give them to me as ONE downloadable ZIP file named COFFEEHOME_Image_Set.zip containing exactly these files:
+1. COFFEEHOME_MAIN.png — the product alone, front view, on a pure white background (RGB 255,255,255), filling about 85% of the frame. No text added, no logo, no watermark, no props, no packaging.
+2. COFFEEHOME_LIFE_1.png — the decoration on a white brick kitchen wall above a gas stove and wooden countertop, under a white range hood, daylight.
+3. COFFEEHOME_LIFE_2.png — the decoration above a home coffee corner with a coffee maker, jars of beans and mugs, warm morning light.
+4. COFFEEHOME_LIFE_3.png — the decoration on a beige wall above a wooden buffet in a dining room, with a tray of cups, warm evening light.
+5. COFFEEHOME_LIFE_4.png — the decoration on a light wall in a small modern apartment kitchen above an open shelf with jars, natural daylight.
+   (In all lifestyle images: photorealistic, real home atmosphere, the product shown at its TRUE real-world size relative to furniture — not oversized — and still exactly the same design, piece count and black matte colour.)
+6. COFFEEHOME_ZOOM.png — close-up macro of the laser-cut edges and the black matte finish of the MDF wood.
+7. COFFEEHOME_SCALE.png — the product held by or next to an adult hand / a standard coffee mug so the real size is clear.
+8. COFFEEHOME_DIM_EN.png — the product on white with clean measurement arrows and labels in English: total width 60 cm, height 25 cm, thickness 6 mm, 3 pieces. Use exactly these numbers, nothing else.
+9. COFFEEHOME_DIM_AR.png — the same measurement image with Arabic labels: العرض الكلي 60 سم، الطول 25 سم، السمك 6 مم، 3 قطع. Use exactly these numbers and correctly spelled Arabic.
+10. COFFEEHOME_PACKAGE.png — package contents laid flat on white: exactly 3 black pieces: the word Coffee, the hourglass cup, the word Home. Nothing else (no screws, no tools, no extra pieces).
+
+Rules: same black matte colour and identical design in every image; do not add any brand name, logo or watermark anywhere; no extra accessories that are not in the box. Deliver the ZIP file.

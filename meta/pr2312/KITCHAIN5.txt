@@ -1,0 +1,18 @@
+Recreate EXACTLY the product in the attached photo — same shape, same cut pattern, same number of pieces and elements, same layout, same proportions. Do NOT redesign, simplify or add anything. Only change the background / scene as I specify.
+
+PRODUCT: A vertical hanging wall decoration of 5 black matte MDF wood laser-cut pieces linked one under the other with short jute ropes, with a jute rope hanging loop at the top. From top to bottom: 1) a rolling-pin shaped sign with a whisk, fork, knife, spoon and fork cut out; 2) a coffee cup on a saucer with a heart cut-out; 3) a teapot with a lid and a heart cut-out; 4) a jug with a leaf branch cut-out; 5) a cooking pot with lid and a heart cut-out. Exactly like the photo, total 76 cm long x 20 cm wide.
+
+Create a complete e-commerce image set of 10 square images (2048x2048) and give them to me as ONE downloadable ZIP file named KITCHAIN5_Image_Set.zip containing exactly these files:
+1. KITCHAIN5_MAIN.png — the product alone, front view, on a pure white background (RGB 255,255,255), filling about 85% of the frame. No text added, no logo, no watermark, no props, no packaging.
+2. KITCHAIN5_LIFE_1.png — the hanging decoration on a cream kitchen wall next to a window, above a wooden side table with a candle and books, soft daylight.
+3. KITCHAIN5_LIFE_2.png — the hanging decoration on a narrow wall beside kitchen shelves with jars and plates, natural daylight.
+4. KITCHAIN5_LIFE_3.png — the hanging decoration on the wall of a cosy dining corner beside a wooden cabinet with a tea set, warm evening light.
+5. KITCHAIN5_LIFE_4.png — the hanging decoration on a kitchen wall near the stove and a rack of wooden spoons, warm morning light.
+   (In all lifestyle images: photorealistic, real home atmosphere, the product shown at its TRUE real-world size relative to furniture — not oversized — and still exactly the same design, piece count and black matte colour.)
+6. KITCHAIN5_ZOOM.png — close-up macro of the laser-cut edges and the black matte finish of the MDF wood.
+7. KITCHAIN5_SCALE.png — the product held by or next to an adult hand / a standard coffee mug so the real size is clear.
+8. KITCHAIN5_DIM_EN.png — the product on white with clean measurement arrows and labels in English: total length 76 cm, width 20 cm, 5 pieces linked with jute rope. Use exactly these numbers, nothing else.
+9. KITCHAIN5_DIM_AR.png — the same measurement image with Arabic labels: الطول الكلي 76 سم، العرض 20 سم، 5 قطع متوصلة بحبل خيش. Use exactly these numbers and correctly spelled Arabic.
+10. KITCHAIN5_PACKAGE.png — package contents laid flat on white: exactly 1 hanging decoration made of 5 black pieces already linked with jute rope. Nothing else (no screws, no tools, no extra pieces).
+
+Rules: same black matte colour and identical design in every image; do not add any brand name, logo or watermark anywhere; no extra accessories that are not in the box. Deliver the ZIP file.

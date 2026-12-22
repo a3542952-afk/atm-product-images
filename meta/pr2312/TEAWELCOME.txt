@@ -1,0 +1,18 @@
+Recreate EXACTLY the product in the attached photo — same shape, same cut pattern, same number of pieces and elements, same layout, same proportions. Do NOT redesign, simplify or add anything. Only change the background / scene as I specify.
+
+PRODUCT: A round black matte MDF wood laser-cut wall sign, 40 x 40 cm: a thin outer circle ring, inside a teapot pouring into a cup on a saucer, and the word 'WELCOME' in bold capital letters at the bottom crossing the ring. The word must be spelled exactly 'WELCOME'. Exactly like the photo.
+
+Create a complete e-commerce image set of 10 square images (2048x2048) and give them to me as ONE downloadable ZIP file named TEAWELCOME_Image_Set.zip containing exactly these files:
+1. TEAWELCOME_MAIN.png — the product alone, front view, on a pure white background (RGB 255,255,255), filling about 85% of the frame. No text added, no logo, no watermark, no props, no packaging.
+2. TEAWELCOME_LIFE_1.png — the sign on a light kitchen wall above a counter with a teapot and cups, morning daylight.
+3. TEAWELCOME_LIFE_2.png — the sign on the wall of an entrance hall above a console table with a plant, warm light.
+4. TEAWELCOME_LIFE_3.png — the sign above a home tea and coffee corner with a kettle and a tray of glasses, warm evening lamp light.
+5. TEAWELCOME_LIFE_4.png — the sign on a beige wall in a cosy dining room above a wooden sideboard, soft natural light.
+   (In all lifestyle images: photorealistic, real home atmosphere, the product shown at its TRUE real-world size relative to furniture — not oversized — and still exactly the same design, piece count and black matte colour.)
+6. TEAWELCOME_ZOOM.png — close-up macro of the laser-cut edges and the black matte finish of the MDF wood.
+7. TEAWELCOME_SCALE.png — the product held by or next to an adult hand / a standard coffee mug so the real size is clear.
+8. TEAWELCOME_DIM_EN.png — the product on white with clean measurement arrows and labels in English: 40 cm wide x 40 cm high, thickness 6 mm. Use exactly these numbers, nothing else.
+9. TEAWELCOME_DIM_AR.png — the same measurement image with Arabic labels: 40 سم عرض × 40 سم طول، السمك 6 مم. Use exactly these numbers and correctly spelled Arabic.
+10. TEAWELCOME_PACKAGE.png — package contents laid flat on white: exactly 1 black round sign. Nothing else (no screws, no tools, no extra pieces).
+
+Rules: same black matte colour and identical design in every image; do not add any brand name, logo or watermark anywhere; no extra accessories that are not in the box. Deliver the ZIP file.
