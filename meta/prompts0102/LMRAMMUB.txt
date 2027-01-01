@@ -1,0 +1,14 @@
+TASK: Create a complete e-commerce product image set for a new acrylic LED night lamp – product code LMRAMMUB. Deliver ALL images as one ZIP file named LMRAMMUB_Image_Set.zip (JPG, square 2048x2048).
+
+THE PRODUCT (our own new design – keep it IDENTICAL in every image): a clear acrylic panel CUT IN THE SILHOUETTE OF A TRADITIONAL RAMADAN LANTERN (fanous) – dome top with a small crescent finial, 13 cm wide x 15 cm high, flat tab at the bottom that slots into the base. Engraved design: arabesque lattice windows inside the lantern outline and in the centre the Arabic text «رمضان مبارك» (exactly: ر م ض ا ن   م ب ا ر ك) in a bold rounded modern Arabic font. The engraving is fine laser engraving in clear 3 mm acrylic that glows warm white when lit. The panel slots into a WHITE ROUND LED BASE with a short white USB cable – the base, its shape, size, colour and the cable must look EXACTLY like the attached reference photo (same white round plastic base, same proportions, panel sitting in the slot on top). Use the attached photo ONLY as the reference for the base, the lighting style and the photo quality – do NOT copy its engraving or text. Every Arabic or English letter must be spelled exactly as given, letter by letter, correct Arabic joining, right-to-left, no extra or missing dots.
+
+IMAGES (file names):
+1. LMRAMMUB_MAIN.jpg – product alone, front view, lit warm white, on pure white background (RGB 255,255,255), product fills ~85% of the frame, NO text, NO logo, NO props, no packaging.
+2-5. LMRAMMUB_LIFE_1.jpg … LMRAMMUB_LIFE_4.jpg – be creative: 4 different real, warm lifestyle scenes – Ramadan: an Egyptian iftar table, a console with a brass fanous and dates bowl, a child's bedroom during Ramadan, khayamiya and warm lights. Real Egyptian homes, evening ambience, the lamp glowing. The lamp at its REAL size (13 x 15 cm panel on a ~10 cm round base – a small tabletop lamp, not big).
+6. LMRAMMUB_ZOOM.jpg – close-up macro of the engraved lines and the acrylic edge glowing, same design.
+7. LMRAMMUB_SCALE.jpg – the lamp next to a hand or a coffee mug to show its real small size.
+8. LMRAMMUB_DIM_EN.jpg – the MAIN image on white with clean dimension arrows: width arrow labelled «13 cm» across the acrylic panel and height arrow labelled «15 cm» along the panel. No other text.
+9. LMRAMMUB_DIM_AR.jpg – same as DIM_EN but with the Arabic labels «13 سم» (width arrow) and «15 سم» (height arrow). No other text.
+10. LMRAMMUB_PACKAGE.jpg – package contents flat-lay on white: exactly 1 engraved acrylic panel + 1 white round LED base + 1 white USB cable. Nothing else (no batteries, no box accessories, no props).
+
+Rules: same panel shape, same engraving, same text and same base in all 10 images. No brand names, no logos, no watermarks, no extra accessories. Then give me the ZIP download.

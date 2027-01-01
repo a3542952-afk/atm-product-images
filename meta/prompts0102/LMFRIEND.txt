@@ -1,0 +1,14 @@
+TASK: Create a complete e-commerce product image set for a new acrylic LED night lamp – product code LMFRIEND. Deliver ALL images as one ZIP file named LMFRIEND_Image_Set.zip (JPG, square 2048x2048).
+
+THE PRODUCT (our own new design – keep it IDENTICAL in every image): a HEART-shaped clear acrylic panel (13 cm wide x 15 cm high, with the flat tab at the bottom that slots into the base). Engraved design: small delicate flowers and leaves framing the heart edge, and in the centre the Arabic text «صاحبتي الغالية» (exactly these letters: ص ا ح ب ت ي   ا ل غ ا ل ي ة) in a bold rounded modern Arabic font, with two tiny hearts. The engraving is fine laser engraving in clear 3 mm acrylic that glows warm white when lit. The panel slots into a WHITE ROUND LED BASE with a short white USB cable – the base, its shape, size, colour and the cable must look EXACTLY like the attached reference photo (same white round plastic base, same proportions, panel sitting in the slot on top). Use the attached photo ONLY as the reference for the base, the lighting style and the photo quality – do NOT copy its engraving or text. Every Arabic or English letter must be spelled exactly as given, letter by letter, correct Arabic joining, right-to-left, no extra or missing dots.
+
+IMAGES (file names):
+1. LMFRIEND_MAIN.jpg – product alone, front view, lit warm white, on pure white background (RGB 255,255,255), product fills ~85% of the frame, NO text, NO logo, NO props, no packaging.
+2-5. LMFRIEND_LIFE_1.jpg … LMFRIEND_LIFE_4.jpg – be creative: 4 different real, warm lifestyle scenes – a gift for a best friend: a girl's desk with a notebook and coffee, a bedroom bedside table, a gift box being opened. Real Egyptian homes, evening ambience, the lamp glowing. The lamp at its REAL size (13 x 15 cm panel on a ~10 cm round base – a small tabletop lamp, not big).
+6. LMFRIEND_ZOOM.jpg – close-up macro of the engraved lines and the acrylic edge glowing, same design.
+7. LMFRIEND_SCALE.jpg – the lamp next to a hand or a coffee mug to show its real small size.
+8. LMFRIEND_DIM_EN.jpg – the MAIN image on white with clean dimension arrows: width arrow labelled «13 cm» across the acrylic panel and height arrow labelled «15 cm» along the panel. No other text.
+9. LMFRIEND_DIM_AR.jpg – same as DIM_EN but with the Arabic labels «13 سم» (width arrow) and «15 سم» (height arrow). No other text.
+10. LMFRIEND_PACKAGE.jpg – package contents flat-lay on white: exactly 1 engraved acrylic panel + 1 white round LED base + 1 white USB cable. Nothing else (no batteries, no box accessories, no props).
+
+Rules: same panel shape, same engraving, same text and same base in all 10 images. No brand names, no logos, no watermarks, no extra accessories. Then give me the ZIP download.
